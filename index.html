@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SportPulse - Zapatillas Deportivas</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <div class="slider-container">
+    <!-- Slide 1 - Portada -->
+    <div class="slide active" id="slide1">
+      <div class="slide-content">
+        <div class="text-content">
+          <h2 class="pre-title">NUEVA COLECCIÓN</h2>
+          <h1 class="main-title">Rinde al máximo.</h1>
+          <h2 class="subtitle">Diseñados para superarte.</h2>
+          <button class="cta-button">Descubre más</button>
+        </div>
+        <div class="shoe-3d">
+          <img src="img/tennis1.jpeg" alt="Zapato deportivo" class="floating-shoe">
+          <div class="shadow"></div>
+        </div>
+      </div>
+      <div class="particles"></div>
+    </div>
+
+    <!-- Slide 2 - SpeedRacer X -->
+    <div class="slide" id="slide2">
+      <div class="slide-content">
+        <div class="text-content">
+          <h2 class="model-name">SpeedRacer X</h2>
+          <h1 class="model-tagline">Ligereza + Tracción + Aerodinámico</h1>
+          <div class="features">
+            <div class="feature">
+              <i class="fas fa-tachometer-alt"></i>
+              <span>Máxima velocidad</span>
+            </div>
+            <div class="feature">
+              <i class="fas fa-feather"></i>
+              <span>Ligereza extrema</span>
+            </div>
+          </div>
+          <button class="cta-button">Ver especificaciones</button>
+        </div>
+        <div class="shoe-display">
+          <img src="img/tennis2.jpeg" alt="SpeedRacer X" class="model-shoe">
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 3 - UrbanCore -->
+    <div class="slide" id="slide3">
+      <div class="slide-content">
+        <div class="text-content">
+          <h2 class="model-name">UrbanCore</h2>
+          <h1 class="model-tagline">Potencia tus entrenamientos sin límites</h1>
+          <div class="features">
+            <div class="feature">
+              <i class="fas fa-dumbbell"></i>
+              <span>Estabilidad total</span>
+            </div>
+            <div class="feature">
+              <i class="fas fa-bolt"></i>
+              <span>Respuesta explosiva</span>
+            </div>
+          </div>
+          <button class="cta-button">Ver especificaciones</button>
+        </div>
+        <div class="shoe-display">
+          <img src="img/tennis3.jpeg" alt="UrbanCore" class="model-shoe">
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 4 - DailyFlex -->
+    <div class="slide" id="slide4">
+      <div class="slide-content">
+        <div class="text-content">
+          <h2 class="model-name">DailyFlex</h2>
+          <h1 class="model-tagline">Comodidad para cada paso</h1>
+          <div class="features">
+            <div class="feature">
+              <i class="fas fa-sun"></i>
+              <span>Estilo versátil</span>
+            </div>
+            <div class="feature">
+              <i class="fas fa-cloud"></i>
+              <span>Confort todo el día</span>
+            </div>
+          </div>
+          <button class="cta-button">Ver colección</button>
+        </div>
+        <div class="shoe-display">
+          <img src="img/tennis4.jpeg" alt="DailyFlex" class="model-shoe">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Controles del slider -->
+  <div class="slider-controls">
+    <button class="control prev"><i class="fas fa-chevron-left"></i></button>
+    <div class="pagination">
+      <span class="dot active" data-slide="1"></span>
+      <span class="dot" data-slide="2"></span>
+      <span class="dot" data-slide="3"></span>
+      <span class="dot" data-slide="4"></span>
+    </div>
+    <button class="control next"><i class="fas fa-chevron-right"></i></button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
